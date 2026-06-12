@@ -1,15 +1,27 @@
-# Editor
+# Editor / IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 *~
 
+# Agent tool local configs (user-specific, not for repo)
+.kiro/
+.cursor/
+.windsurf/
+
 # OS
 .DS_Store
 Thumbs.db
 desktop.ini
+ehthumbs.db
 
 # Temporary
 *.tmp
 *.bak
+*.log
+
+# Node (if testing skills in a project context)
+node_modules/
+.env
+.env.*
