@@ -42,6 +42,17 @@ This repository is organized into clear categories:
 │   │   ├── 90-implementation-guardrails.md
 │   │   └── 99-agent-checklists.md
 │   │
+│   ├── pricing-monetization/           # SaaS pricing, paywalls, and monetization strategy
+│   │   ├── README.md
+│   │   ├── WORKFLOW.md
+│   │   ├── MODULES.md
+│   │   ├── TEMPLATES.md
+│   │   ├── AGENT_EXECUTION_GUIDE.md
+│   │   ├── ALTERNATIVES.md
+│   │   ├── PRICING_STRATEGY_GUIDE.md
+│   │   ├── IMPLEMENTATION_ARTIFACTS.md
+│   │   └── modules/                    # 14 individual module files (A-N)
+│   │
 │   ├── senior-engineering/              # Codebase audit & production-readiness skill pack
 │   │   ├── SKILLS-INDEX.md
 │   │   ├── 00-agent-rules.md
@@ -102,6 +113,7 @@ This repository is organized into clear categories:
 | Full-stack feature development | Above + `agent-skills/senior-engineering/` |
 | Premium UI/frontend work | `agent-skills/frontend-design/` + `agent-rules/post-change-audit.md` |
 | Audio/music web app | `agent-skills/audio-app/` (full pack) |
+| SaaS pricing & monetization | `agent-skills/pricing-monetization/` (full pack) |
 | Debugging persistent bugs | `prompts/02-refresh-playbook.md` |
 | Codebase audit before launch | `agent-skills/senior-engineering/SKILLS-INDEX.md` (follow the workflow) |
 
